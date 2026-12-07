@@ -1,6 +1,6 @@
 cask "spacemark" do
-  version "0.1.0"
-  sha256 "faa5f55fe5b3965ca2846284c0cc50da4c5fb2fd20c698ac723db8ac63ba5023"
+  version "0.1.1"
+  sha256 "ce27a409c97e2fc563103bb8c82d7eb56184cf1dd1b4715fca64836081fc9e96"
 
   url "https://github.com/philipsjordan/spacemark/releases/download/v#{version}/Spacemark-#{version}.zip"
   name "Spacemark"
