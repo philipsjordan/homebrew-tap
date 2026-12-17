@@ -1,6 +1,6 @@
 cask "unhook" do
-  version "0.1.3"
-  sha256 "c3421a22ee62887050f12a313f4e3098adc0d2f708c4da0c582b9e39f778a2ab"
+  version "0.1.4"
+  sha256 "4ba562c02fba312f551dc0e9dd3c80932a0a494a830cb63285ae56a4f8d01168"
 
   url "https://github.com/philipsjordan/unhook/releases/download/v#{version}/Unhook-#{version}.zip"
   name "Unhook"
